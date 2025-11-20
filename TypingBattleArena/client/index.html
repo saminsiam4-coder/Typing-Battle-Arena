@@ -1,0 +1,45 @@
+<body>
+  <div class="container">
+
+    <div id="joinBox" class="card">
+      <h1>Typing Battle Arena</h1>
+      <input id="username" placeholder="Enter username" />
+      <button id="joinBtn">Join Battle</button>
+      <p id="status">Not connected</p>
+    </div>
+
+    <div id="battleBox" class="card hidden">
+      <h2 id="pairMsg">Waiting for opponent...</h2>
+      <p id="opponentInfo"></p>
+    </div>
+
+    <div id="gameBox" class="card hidden">
+      <h2>Round Started!</h2>
+      <p id="textToType"></p>
+      <textarea id="typingArea" placeholder="Start typing here..." rows="4"></textarea>
+      <p id="progress"></p>
+    </div>
+
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+//Replace body with://
+
+<body>
+    <div>
+        <input id="roomInput" placeholder="Room ID" />
+        <button onclick="joinRoom()">Join Room</button>
+        <button onclick="startRound()">Start Round</button>
+    </div>
+
+    <h3 id="roundText"></h3>
+
+    <textarea id="typingBox" oninput="handleTyping()" disabled></textarea>
+
+    <h3 id="winner"></h3>
+
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="script.js"></script>
+</body>
